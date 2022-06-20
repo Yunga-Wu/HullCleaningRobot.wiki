@@ -64,6 +64,17 @@ Welcome to the HullCleaningRobot wiki!
 `roslaunch mavros px248.launch`
 
 # 代码调试
+## IDE
+- Ubuntu 16.04
+- Eclipse 3.8.1-8
+- ardupilot源码导入eclipse:
+1. 在Ubuntu 的app store中搜索eclipse，点击安装
+2. 在eclipseWorkspace中新建eclipse项目“ardupilot2”  
+![image](https://github.com/Yunga-Wu/HullCleaningRobot/blob/main/image/NewEclipseProject1.png)
+![image](https://github.com/Yunga-Wu/HullCleaningRobot/blob/main/image/NewEclipseProject2.png)
+3. 右键单击项目名称，选择import，选择ardupilot源码文件夹，将代码导入项目文件夹中，done  
+![image](https://github.com/Yunga-Wu/HullCleaningRobot/blob/main/image/EclipseImport1.png)
+![image](https://github.com/Yunga-Wu/HullCleaningRobot/blob/main/image/EclipseImport2.png)
 ## Code
 `cout << "Hello World." << endl; // 这是单行代码`
 
