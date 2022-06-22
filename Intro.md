@@ -94,6 +94,7 @@ void main(){
 - 【5】[QGroundControl](https://docs.qgroundcontrol.com/master/en/): QGroundControl provides full flight control and vehicle setup for PX4 or ArduPilot powered vehicles. 
 - 【6】[Robotics Homepage](https://bluerobotics.com/learn/)
 - 【7】[BlueROV ROS wiki](http://wiki.ros.org/Robots/BlueROV): The BlueROV is a remotely operated underwater vehicle from Blue Robotics. It features Blue Robotics thrusters, a flight controller with ArduSub software, and a RaspberryPi running ROS.
-- 【8】[ROVMaker Forum](http://rovmaker.cn/): Underwater Robotics Chinese Forum
-- 【9】[zed ros wrapper](http://wiki.ros.org/zed-ros-wrapper)
+- 【8】[SeaRobotix – 鳌海水下机器人官网](https://searobotix.com/)
+- 【9】[ROVMaker Forum](http://rovmaker.cn/): Underwater Robotics Chinese Forum
+- 【10】[zed ros wrapper](http://wiki.ros.org/zed-ros-wrapper)
 
